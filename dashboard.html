@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Running Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h2 id="username"></h2>
+
+<div id="map"></div>
+
+<div class="stats">
+
+<h3>Distance: <span id="distance">0</span> km</h3>
+<h3>Speed: <span id="speed">0</span> km/h</h3>
+<h3>Calories: <span id="calories">0</span></h3>
+<h3>Points: <span id="points">0</span></h3>
+
+</div>
+
+<button onclick="startRun()">Start Running</button>
+<button onclick="stopRun()">Stop Running</button>
+
+<h2>Weekly Running Chart</h2>
+
+<canvas id="runChart"></canvas>
+
+<h2>Run History</h2>
+
+<table>
+
+<tr>
+<th>Date</th>
+<th>Distance</th>
+<th>Speed</th>
+</tr>
+
+<tbody id="history"></tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
